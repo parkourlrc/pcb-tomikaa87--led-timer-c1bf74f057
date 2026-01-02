@@ -126,7 +126,7 @@ Clock_Time SunriseSunset_calculate(
     const bool sunset,
     const uint16_t dayOfYear
 ) {
-    if (dayOfYear >= 365) {
+    if (dayOfYear >= (sizeof(SunriseSunsetLUT) / sizeof(SunriseSunsetLUT[0]))) {
         return 0;
     }
 
